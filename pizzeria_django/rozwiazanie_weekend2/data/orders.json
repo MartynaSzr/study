@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "customer_id": 1,
+    "items": [
+      {
+        "pizza_name": "Quattro Formaggi",
+        "pizza_price": 35.0,
+        "quantity": 2
+      }
+    ],
+    "discount_percent": null
+  }
+]
